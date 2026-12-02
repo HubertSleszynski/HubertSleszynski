@@ -27,9 +27,9 @@ and PostgreSQL.
 
 [![Frontend](https://skillicons.dev/icons?i=html,css,sass,tailwind,js,ts,react,nextjs)](https://skillicons.dev)
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,firebase)](https://skillicons.dev)
 
-[![Tools](https://skillicons.dev/icons?i=vscode,git,github,vite,npm,yarn,firebase,figma,postman)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vscode,git,github,vite,npm,yarn,docker,figma,postman)](https://skillicons.dev)
 
 ---
 
